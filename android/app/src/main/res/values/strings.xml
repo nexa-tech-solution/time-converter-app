@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Time Converter</string>
+    <string name="reminders">Meeting reminders</string>
 </resources>

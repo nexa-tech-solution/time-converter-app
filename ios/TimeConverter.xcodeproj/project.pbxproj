@@ -7,24 +7,76 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		05F8F5EB9F641724D145CB82 /* DMSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 486FC36F738680878FAAB93C /* DMSans-Regular.ttf */; };
 		0C80B921A6F3F58F76C31292 /* libPods-TimeConverter.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-TimeConverter.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		1F4AB858F43567B387684B0B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		2732A41877292A44936CA1FE /* ClockWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 2CEDC5E3E7F6CC7268991E95 /* ClockWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		32EBC2471824023B603E6E9D /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6398A2148D585A9128532CC /* SharedState.swift */; };
+		3A865CBB9DC0D150396C203A /* BeVietnamPro-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B68A3B6D69995FE428AFA6D2 /* BeVietnamPro-Medium.ttf */; };
+		4DC552FF90DB50DE0861D119 /* BeVietnamPro-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7345CC35F8668ACFA74B06B3 /* BeVietnamPro-Regular.ttf */; };
+		65DF07C24D45B3FD2D2A5AC1 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6398A2148D585A9128532CC /* SharedState.swift */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		7A12C9B0DE9B3BD3719E88CD /* DMSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 465D6FF3D2FDB1C73A4E6656 /* DMSans-Medium.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8B3FF9E7E24E61BC439510CA /* DMSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 486FC36F738680878FAAB93C /* DMSans-Regular.ttf */; };
+		8E3A94D2EC381141CB94CC04 /* ClockWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ED63F3C151DC4FA4F16138 /* ClockWidget.swift */; };
+		A9D996A7420580489B7BCDC5 /* BeVietnamPro-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B68A3B6D69995FE428AFA6D2 /* BeVietnamPro-Medium.ttf */; };
+		C5F1E82376BDD753A8D8EB19 /* DMSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 465D6FF3D2FDB1C73A4E6656 /* DMSans-Medium.ttf */; };
+		CE9DDD0BFC08E1091A4F513B /* TimeConverterNative.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68CF5D93AE23D6F88EC208B9 /* TimeConverterNative.swift */; };
+		E03EC790AFA23ED4EC741767 /* TimeConverterNative.m in Sources */ = {isa = PBXBuildFile; fileRef = A5295C3CA89B96F043224B07 /* TimeConverterNative.m */; };
+		F765D0A5374D98182883FAA9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE35BB71895018C5B09D6E14 /* Foundation.framework */; };
+		FE8516BA3B5A7A562FD90289 /* BeVietnamPro-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7345CC35F8668ACFA74B06B3 /* BeVietnamPro-Regular.ttf */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0E97BB6C1182E673AC19811F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 23ACFD306D9CC7EEFC606C2C;
+			remoteInfo = ClockWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E71E604DCC2F60A2945BF6DF /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2732A41877292A44936CA1FE /* ClockWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		13B07F961A680F5B00A75B9A /* TimeConverter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TimeConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = TimeConverter/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = TimeConverter/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = TimeConverter/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		2CEDC5E3E7F6CC7268991E95 /* ClockWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClockWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		3B4392A12AC88292D35C810B /* Pods-TimeConverter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TimeConverter.debug.xcconfig"; path = "Target Support Files/Pods-TimeConverter/Pods-TimeConverter.debug.xcconfig"; sourceTree = "<group>"; };
+		465D6FF3D2FDB1C73A4E6656 /* DMSans-Medium.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "DMSans-Medium.ttf"; sourceTree = "<group>"; };
+		486FC36F738680878FAAB93C /* DMSans-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "DMSans-Regular.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-TimeConverter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TimeConverter.release.xcconfig"; path = "Target Support Files/Pods-TimeConverter/Pods-TimeConverter.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-TimeConverter.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-TimeConverter.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		66C8C116A405744098E2A90E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		68CF5D93AE23D6F88EC208B9 /* TimeConverterNative.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TimeConverterNative.swift; path = TimeConverter/TimeConverterNative.swift; sourceTree = "<group>"; };
+		7345CC35F8668ACFA74B06B3 /* BeVietnamPro-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "BeVietnamPro-Regular.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = TimeConverter/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = TimeConverter/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A5295C3CA89B96F043224B07 /* TimeConverterNative.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TimeConverterNative.m; path = TimeConverter/TimeConverterNative.m; sourceTree = "<group>"; };
+		B1EEE824CC175CAE269C9D20 /* TimeConverter.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; name = TimeConverter.entitlements; path = TimeConverter/TimeConverter.entitlements; sourceTree = "<group>"; };
+		B68A3B6D69995FE428AFA6D2 /* BeVietnamPro-Medium.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "BeVietnamPro-Medium.ttf"; sourceTree = "<group>"; };
+		E6398A2148D585A9128532CC /* SharedState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SharedState.swift; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		ED8515FD4B87E7532B6E8160 /* ClockWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = ClockWidget.entitlements; sourceTree = "<group>"; };
+		F1ED63F3C151DC4FA4F16138 /* ClockWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClockWidget.swift; sourceTree = "<group>"; };
+		FE35BB71895018C5B09D6E14 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -33,6 +85,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				0C80B921A6F3F58F76C31292 /* libPods-TimeConverter.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F483BED5FA8FC53351E8189 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F765D0A5374D98182883FAA9 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -47,8 +107,19 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				68CF5D93AE23D6F88EC208B9 /* TimeConverterNative.swift */,
+				A5295C3CA89B96F043224B07 /* TimeConverterNative.m */,
+				B1EEE824CC175CAE269C9D20 /* TimeConverter.entitlements */,
 			);
 			name = TimeConverter;
+			sourceTree = "<group>";
+		};
+		1DCFB25AF184E05C0F76B8C4 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				FE35BB71895018C5B09D6E14 /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
@@ -56,8 +127,21 @@
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
 				5DCACB8F33CDC322A6C60F78 /* libPods-TimeConverter.a */,
+				1DCFB25AF184E05C0F76B8C4 /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		62B781EA96823C57EC86F888 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				486FC36F738680878FAAB93C /* DMSans-Regular.ttf */,
+				465D6FF3D2FDB1C73A4E6656 /* DMSans-Medium.ttf */,
+				7345CC35F8668ACFA74B06B3 /* BeVietnamPro-Regular.ttf */,
+				B68A3B6D69995FE428AFA6D2 /* BeVietnamPro-Medium.ttf */,
+			);
+			name = Fonts;
+			path = Fonts;
 			sourceTree = "<group>";
 		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
@@ -75,6 +159,8 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				ACA974D4471A9C34FDFCDBD7 /* ClockWidget */,
+				62B781EA96823C57EC86F888 /* Fonts */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -85,8 +171,21 @@
 			isa = PBXGroup;
 			children = (
 				13B07F961A680F5B00A75B9A /* TimeConverter.app */,
+				2CEDC5E3E7F6CC7268991E95 /* ClockWidget.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		ACA974D4471A9C34FDFCDBD7 /* ClockWidget */ = {
+			isa = PBXGroup;
+			children = (
+				E6398A2148D585A9128532CC /* SharedState.swift */,
+				F1ED63F3C151DC4FA4F16138 /* ClockWidget.swift */,
+				66C8C116A405744098E2A90E /* Info.plist */,
+				ED8515FD4B87E7532B6E8160 /* ClockWidget.entitlements */,
+			);
+			name = ClockWidget;
+			path = ClockWidget;
 			sourceTree = "<group>";
 		};
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
@@ -109,6 +208,7 @@
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
+				E71E604DCC2F60A2945BF6DF /* Embed App Extensions */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
 				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
 				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
@@ -117,11 +217,29 @@
 			buildRules = (
 			);
 			dependencies = (
+				FC84D9DCB04523B87842BAD5 /* PBXTargetDependency */,
 			);
 			name = TimeConverter;
 			productName = TimeConverter;
 			productReference = 13B07F961A680F5B00A75B9A /* TimeConverter.app */;
 			productType = "com.apple.product-type.application";
+		};
+		23ACFD306D9CC7EEFC606C2C /* ClockWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38221FDA5087742C1F17BBF4 /* Build configuration list for PBXNativeTarget "ClockWidget" */;
+			buildPhases = (
+				78ED7661C65A6EF243C1428D /* Sources */,
+				1F483BED5FA8FC53351E8189 /* Frameworks */,
+				46CE8F830364EE3255F2E683 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClockWidget;
+			productName = ClockWidget;
+			productReference = 2CEDC5E3E7F6CC7268991E95 /* ClockWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -150,6 +268,7 @@
 			projectRoot = "";
 			targets = (
 				13B07F861A680F5B00A75B9A /* TimeConverter */,
+				23ACFD306D9CC7EEFC606C2C /* ClockWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -162,6 +281,21 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				1F4AB858F43567B387684B0B /* PrivacyInfo.xcprivacy in Resources */,
+				05F8F5EB9F641724D145CB82 /* DMSans-Regular.ttf in Resources */,
+				C5F1E82376BDD753A8D8EB19 /* DMSans-Medium.ttf in Resources */,
+				4DC552FF90DB50DE0861D119 /* BeVietnamPro-Regular.ttf in Resources */,
+				A9D996A7420580489B7BCDC5 /* BeVietnamPro-Medium.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46CE8F830364EE3255F2E683 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B3FF9E7E24E61BC439510CA /* DMSans-Regular.ttf in Resources */,
+				7A12C9B0DE9B3BD3719E88CD /* DMSans-Medium.ttf in Resources */,
+				FE8516BA3B5A7A562FD90289 /* BeVietnamPro-Regular.ttf in Resources */,
+				3A865CBB9DC0D150396C203A /* BeVietnamPro-Medium.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -261,10 +395,31 @@
 			buildActionMask = 2147483647;
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
+				65DF07C24D45B3FD2D2A5AC1 /* SharedState.swift in Sources */,
+				CE9DDD0BFC08E1091A4F513B /* TimeConverterNative.swift in Sources */,
+				E03EC790AFA23ED4EC741767 /* TimeConverterNative.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78ED7661C65A6EF243C1428D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E3A94D2EC381141CB94CC04 /* ClockWidget.swift in Sources */,
+				32EBC2471824023B603E6E9D /* SharedState.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FC84D9DCB04523B87842BAD5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ClockWidget;
+			target = 23ACFD306D9CC7EEFC606C2C /* ClockWidget */;
+			targetProxy = 0E97BB6C1182E673AC19811F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
@@ -273,6 +428,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = TimeConverter/TimeConverter.entitlements;
 				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 46MQJN23JJ;
 				ENABLE_BITCODE = NO;
@@ -308,6 +464,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = TimeConverter/TimeConverter.entitlements;
 				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 46MQJN23JJ;
 				INFOPLIST_FILE = TimeConverter/Info.plist;
@@ -332,6 +489,35 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
 				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		18EB6456C6E9913691116B57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = ClockWidget/ClockWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 46MQJN23JJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClockWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Time Converter";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexa.timeconverter.ClockWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -491,6 +677,34 @@
 			};
 			name = Release;
 		};
+		DD194D87259D9F35CC97050C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = ClockWidget/ClockWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 46MQJN23JJ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClockWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Time Converter";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexa.timeconverter.ClockWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -499,6 +713,15 @@
 			buildConfigurations = (
 				13B07F941A680F5B00A75B9A /* Debug */,
 				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		38221FDA5087742C1F17BBF4 /* Build configuration list for PBXNativeTarget "ClockWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18EB6456C6E9913691116B57 /* Release */,
+				DD194D87259D9F35CC97050C /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
